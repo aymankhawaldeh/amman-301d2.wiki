@@ -1,5 +1,5 @@
 # JQUERY
-what this mean ? it's as a way to write in javaScript but in short and fast way and you can do small codes not like the normal way when you write in javaScript and we can do many things  like select element $('element') or write text  $('element').text('hi') or do css or event and every thing.
+what does this mean ? it's as a way to write in javaScript but in short and fast way and you can do small codes not like the normal way when you write in javaScript and we can do many things  like select element $('element') or write text  $('element').text('hi') or do css or event and every thing.
 # EVENT
 we can use it in different cases such us when we move the mouse or when we click or submit or key and many things and we have some thing called (on) it's will be use when the user move the mouse on the list or click .
 # DOM
