@@ -1,4 +1,4 @@
-# Handlebars.js
+# Handlebars
 
 what does that mean ?
 
@@ -6,7 +6,7 @@ we can use it like a library in html with a <script> tag which also has somethin
 
 Handlebars doesn't allow you to write JavaScript directly within templates. Instead, it gives you helpers. These are JavaScript functions that you can call from your templates, and help you reuse code and create complex templates. To call a helper, just use it as an expression.
 
-# Flexbox
+#  Flexbox
  
 
 this one be worry on element such us parent and children and e.g.
