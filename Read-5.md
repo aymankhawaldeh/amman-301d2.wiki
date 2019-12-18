@@ -1,0 +1,3 @@
+# Heroku is a cloud platform that lets companies build, deliver, monitor and scale apps .
+
+here i read about how to deploying a Node.js app to Heroku  and how to run them in our platform by install heroku and login after that i can see my version after the must prepare the app and that will be done by clone the node--js-getting-started  and after that i read we must deploy the app and that will be done by creat heroku and push the master of it and after that i must do something call view logs 
