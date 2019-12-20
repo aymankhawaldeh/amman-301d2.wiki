@@ -1,0 +1,2 @@
+# Node.js 
+is an open source server environment and it uses JavaScript on the server and we can do that after install it and we can check that by writing node -v and i read that node.js has excellent es6 support and node.js can generate dynamic page content also  can create, open, read, write, delete, and close files on the server
