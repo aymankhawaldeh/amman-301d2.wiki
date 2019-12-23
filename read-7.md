@@ -1,0 +1,2 @@
+# SQL
+what does SQL mean ?it means structured query language and it dot the technical and non technical users and it's a simple language  SQL databases it's safe and scalable storage for millions of websites and applications.
